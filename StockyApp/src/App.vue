@@ -1,47 +1,31 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
-</script>
-
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
-
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
-  <main>
-    <TheWelcome />
+  <main class="landing">
+    <h1>HealthTracker App</h1>
+    <p>
+      HealthTracker App helps you record your daily health information and follow your progress over
+      time.
+    </p>
   </main>
 </template>
 
 <style scoped>
-header {
-  line-height: 1.5;
+.landing {
+  /* span both columns of the #app grid defined in main.css */
+  grid-column: 1 / -1;
+  max-width: 40rem;
+  margin: 0 auto;
+  text-align: center;
 }
 
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
+h1 {
+  margin-bottom: 1rem;
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-heading);
 }
 
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
+p {
+  font-size: 1.2rem;
 }
 </style>
